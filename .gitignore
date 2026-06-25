@@ -1,0 +1,6 @@
+*.log
+*.tmp
+bin/
+obj/
+src/**/bin/
+src/**/obj/
